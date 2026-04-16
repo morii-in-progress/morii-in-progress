@@ -2,6 +2,7 @@
   <main class="home">
     <h1 class="title">Morii</h1>
     <p class="subtitle">a life in progress</p>
+    <NuxtLink class="about-link" to="/about">About</NuxtLink>
   </main>
 </template>
 
@@ -29,5 +30,19 @@
   margin-top: 16px;
   font-size: 18px;
   color: rgba(255, 255, 255, 0.72);
+}
+
+.about-link {
+  margin-top: 24px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  padding-bottom: 2px;
+}
+
+.about-link:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.75);
 }
 </style>
